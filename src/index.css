@@ -143,3 +143,135 @@ input[type="checkbox"] {
   right: 0;
   width: 100%;
 }
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+  html {
+    font-size: 50%;
+  }
+
+  h1 {
+    font-size: 5rem;
+    word-spacing: 15px;
+    letter-spacing: -2px;
+    padding: 1.6rem 0;
+  }
+
+  .add-form {
+    gap: 1rem;
+    padding: 1.6rem;
+  }
+
+  h3 {
+    margin-right: 1rem;
+    font-size: 2rem;
+  }
+
+  button,
+  select,
+  input {
+    padding: 0.8rem 2rem;
+    font-size: 1.6rem;
+  }
+
+  .add-form button {
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .list {
+    padding: 2rem 0 16rem 0;
+    gap: 1.6rem;
+  }
+
+  .list ul {
+    width: 95%;
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+
+  .actions button,
+  .list select {
+    padding: 0.6rem 1.6rem;
+    font-size: 1.2rem;
+    margin: 0 0.4rem;
+  }
+
+  .stats {
+    padding: 1.6rem 0;
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 45%;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    word-spacing: 8px;
+    letter-spacing: -1px;
+    padding: 1rem 0;
+  }
+
+  .add-form {
+    padding: 1rem;
+    flex-wrap: wrap;
+  }
+
+  h3 {
+    font-size: 1.6rem;
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  button,
+  select,
+  input {
+    padding: 0.6rem 1.2rem;
+    font-size: 1.3rem;
+  }
+
+  .add-form select,
+  .add-form input {
+    flex: 1;
+    min-width: 100px;
+  }
+
+  .add-form button {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .list {
+    padding: 1rem 0 14rem 0;
+    gap: 1rem;
+  }
+
+  .list ul {
+    width: 98%;
+  }
+
+  .actions button,
+  .list select {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    margin: 0.2rem;
+  }
+
+  input[type="checkbox"] {
+    height: 1.6rem;
+    width: 1.6rem;
+  }
+
+  .list li button {
+    font-size: 1.4rem;
+    padding: 0.4rem;
+  }
+
+  .stats {
+    padding: 1rem 0.5rem;
+    font-size: 1.1rem;
+  }
+}
